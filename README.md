@@ -1,2 +1,3 @@
-# goit-js-hw-05
-Fifth JS homework
+# goit-js-hw-06
+
+Sixth JS homework
